@@ -1,0 +1,15 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment variables
+.env
+
+# React build
+build/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
