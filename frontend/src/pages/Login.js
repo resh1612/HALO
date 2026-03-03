@@ -7,7 +7,6 @@ const Login = () => {
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-
   const [error, setError] = useState("");
 
   const validate = () => {
@@ -35,10 +34,15 @@ const Login = () => {
 
     try {
       const res = await login({ email, password });
-      console.log(res.data);
+
+      // store token
+      if (res?.data?.token) {
+        localStorage.setItem("token", res.data.token);
+      }
+
       navigate("/dashboard");
-    } catch {
-      setError("Invalid login credentials");
+    } catch (err) {
+      setError(err.response?.data?.message || "Invalid login credentials");
     }
   };
 
@@ -54,7 +58,10 @@ const Login = () => {
             type="email"
             placeholder="Email address"
             value={email}
-            onChange={(e) => setEmail(e.target.value)}
+            onChange={(e) => {
+              setEmail(e.target.value);
+              setError("");
+            }}
             style={styles.input}
             required
           />
@@ -63,19 +70,18 @@ const Login = () => {
             type="password"
             placeholder="Password (min 8 characters)"
             value={password}
-            onChange={(e) => setPassword(e.target.value)}
+            onChange={(e) => {
+              setPassword(e.target.value);
+              setError("");
+            }}
             style={styles.input}
             required
           />
 
-          <button style={styles.button}>Login</button>
+          <button type="submit" style={styles.button}>
+            Login
+          </button>
         </form>
-
-        <div style={{ margin: "20px 0" }}>or</div>
-
-        <button style={styles.googleButton}>
-          Continue with Google
-        </button>
       </div>
     </div>
   );
@@ -106,6 +112,7 @@ const styles = {
     padding: 10,
     borderRadius: 6,
     border: "1px solid #ccc",
+    fontSize: 14,
   },
   button: {
     padding: 12,
@@ -115,14 +122,7 @@ const styles = {
     color: "white",
     fontWeight: "bold",
     cursor: "pointer",
-  },
-  googleButton: {
-    padding: 12,
-    borderRadius: 6,
-    border: "1px solid #ddd",
-    background: "white",
-    cursor: "pointer",
-    fontWeight: "bold",
+    fontSize: 15,
   },
   error: {
     color: "red",

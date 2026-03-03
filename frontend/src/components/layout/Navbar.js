@@ -1,12 +1,11 @@
-import useAuth from "../../hooks/useAuth";
-
+import { useAuth } from "../../context/Authcontext";
 const Navbar = () => {
   const { logout } = useAuth();
 
   return (
-    <div style={{ background: "#ccc", padding: "10px" }}>
-      <button onClick={logout}>Logout</button>
-    </div>
+    <button onClick={logout}>
+      Logout
+    </button>
   );
 };
 
