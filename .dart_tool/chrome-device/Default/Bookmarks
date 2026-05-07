@@ -1,0 +1,128 @@
+{
+   "checksum": "65d3da81416f484b0ca2fb6d377f94d0",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13419537225356422",
+            "date_last_used": "0",
+            "guid": "6bdac5db-fdb7-4d5e-9530-8e73031111eb",
+            "id": "14",
+            "name": "Lenovo Support",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://support.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13419537225354823",
+            "date_last_used": "0",
+            "guid": "4adf8398-3599-41cb-bcc2-006943c2930c",
+            "id": "13",
+            "name": "Lenovo",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13419537225352968",
+            "date_last_used": "0",
+            "guid": "70125bbf-1a93-4771-82a9-a4438a4c4928",
+            "id": "12",
+            "name": "McAfee",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/lenovo.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13392634229293182",
+            "date_last_used": "13393099495402192",
+            "guid": "17b0816d-067f-4182-9504-23e8524bfa6d",
+            "id": "10",
+            "name": "S7-M3-D1-Functions-Automata Coding-Home Challenge: Attempt review",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "http://training.saveetha.in/mod/quiz/review.php?attempt=1599973&cmid=2175",
+            "visit_count": 2
+         }, {
+            "date_added": "13419536682590356",
+            "date_last_used": "0",
+            "guid": "760dcd4c-9d37-4e51-85d7-c92ad07c2806",
+            "id": "9",
+            "name": "Lenovo Support",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://support.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13419536682589679",
+            "date_last_used": "0",
+            "guid": "b59205e6-675f-43e6-8617-e1918cc96515",
+            "id": "8",
+            "name": "Lenovo",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13419536682588578",
+            "date_last_used": "0",
+            "guid": "723a9c84-147e-4037-9a58-3aa86e8e06d1",
+            "id": "7",
+            "name": "McAfee",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/lenovo.html",
+            "visit_count": 0
+         } ],
+         "date_added": "13419536682337580",
+         "date_last_used": "0",
+         "date_modified": "13419537225356422",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13419536682337580",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13419536682337580",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13419536682337580",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Workspaces",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CjEKDgiIgQISCMmM30eaAQAAEgAqGHVSZmhnL0hYTFp1a1RkT2hzVjZPWkE9PUgDoAYHEo4BCAUSiQEKHHdSQnJaTCs2UEE5YXZLZ2pOUDdKWERMY2Z2cz0SJDRkMWE5MGJjLTMwZjItNTNjNC05MWFjLTQzNWU3NzJmNmY2ZRgAIAAoADDImf6+pDM4z5z+vqQzQM+c/r6kM0ocbm14NjVzUUR2eEk4VGdFZXYrQStudHRvU240PVoAZQAAAADCPgJgABKsAQgKEqcBChxraUd4Y1VCMmVsV0ZtSGxIRGRvSmpDb1JnLzg9EiQxN2IwODE2ZC0wNjdmLTQxODItOTUwNC0yM2U4NTI0YmZhNmQYACAAKAAw6q+dvIgzOMKm+bPwMkDCpvmz8DJKHFREUGhyVzN3MloxKzY3RG01YkRlenBWazVjYz1aHiIcVjN2UFlsTmwzcEFqZFN0TWF0S0w3NDBlOWNRPWUst1AYwj4CYAUSjgEIARKJAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRIkMmUxODNiNDktYzE3ZC01YTAwLTg1NWUtODE1OWU0NmQyNDc1GAAgACgAMOa0jtupMjjNvI7bqTJAzbyO26kyShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAAMI+AmAAEo4BCAISiQEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SJDEyYjI3OTBlLTllZGQtNWNjNi04ZTEzLTQzOWQ4NzI5Nzc2NhgAIAAoADDntI7bqTI487yO26kyQPO8jtupMkocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAADCPgJgABKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQ0MzNlNTZiMC1lNTFjLTU0MGUtOGVlNi03YTFhMmYyMmU1YTAYACAAKAAw7LSO26kyOK29jtupMkCtvY7bqTJKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAAwADgA",
+   "version": 1
+}
